@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>test</title>
+        <meta name="charset" content="UTF-8">
+    </head>
+    <body style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px;">
+        <div class="parent" style="width: 30vw; padding: 15px; display: flex; flex-direction: row; justify-content: space-evenly; background-color: #eee;">
+            <div class="red"></div>
+            <div class="green"></div>
+            <div class="yellow"></div>
+            <div class="blue"></div>
+        </div>
+        <div class="changes"></div>
+        <script src="js.js"></script>
+    </body>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .red{width: 100px; height: 100px; background-color: #f00; opacity: 0.4; transition: all 0.5s ease-in-out; cursor: pointer;}
+        .green{width: 100px; height: 100px; background-color: #0f0; opacity: 0.4; transition: all 0.5s ease-in-out; cursor: pointer;}
+        .yellow{width: 100px; height: 100px; background-color: #ff0; opacity: 0.4; transition: all 0.5s ease-in-out; cursor: pointer;}
+        .blue{width: 100px; height: 100px; background-color: #00f; opacity: 0.4; transition: all 0.5s ease-in-out; cursor: pointer;}
+        .changes{width: 450px; height: 250px; border-radius: 10px;}
+        .red:hover, .green:hover, .yellow:hover, .blue:hover{
+            opacity: 1;
+        }
+    </style>
+</html>
